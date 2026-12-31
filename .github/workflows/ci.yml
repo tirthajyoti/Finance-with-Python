@@ -1,0 +1,51 @@
+name: Finance notebook regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: finance-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.13']
+    env:
+      FINANCEAPI_LIVE: '0'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+      - name: Install and check dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+      - name: Run regression tests and coverage
+        run: python -m pytest -q --cov=financeAPI --cov-report=term-missing --cov-fail-under=85
+      - name: Execute notebook with a fresh kernel
+        run: python scripts/run_notebooks.py
+      - name: Save executed notebook
+        uses: actions/upload-artifact@v7
+        with:
+          name: finance-notebook-py${{ matrix.python-version }}
+          path: artifacts/notebooks/
+          if-no-files-found: error
+          retention-days: 14

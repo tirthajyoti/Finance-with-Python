@@ -1,10 +1,10 @@
 # Python package to collect financial metrics and ratios data
 ## Dr. Tirthajyoti Sarkar, Fremont, CA, June 2020
 
-We wrote a simple Python class script for interfacing with a [financial data microservice](https://financialmodelingprep.com/).
+This Python client interfaces with [Financial Modeling Prep](https://financialmodelingprep.com/) and builds pandas DataFrames with company profile, key metric, and ratio data. It also provides simple bar charts and scatter plots.
 
-You can pull data about and build a Pandas DataFrame with almost all important financial metrics and ratios by invoking a simple method.
+The [example notebook](Test_FinanceAPI.ipynb) now runs offline by default with clearly labeled fictional demonstration records. The original plotting method names and fields used by the notebook remain available.
 
-We also provide simple charting methods (bar chart and scatter plots) for analyzing the data graphically.
+For real data, obtain your own FMP API key, set `FMP_API_KEY` and opt in by setting `FINANCEAPI_LIVE=1` before opening the notebook. The old git-ignored `Secret_Key.txt` file is also supported. Credentials and provider access are your responsibility; current live endpoint entitlement has not been verified.
 
-Note that you need to obtain your own secret API key (free) from the website and register it after instantiating the class object.
+See the [repository README](../README.md) for setup, live mode and regression testing.

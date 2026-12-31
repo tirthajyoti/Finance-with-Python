@@ -1,0 +1,146 @@
+{
+  "AAPL": {
+    "profile": {
+      "symbol": "AAPL",
+      "companyName": "Apple (demo)",
+      "price": 150,
+      "marketCap": 600000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "AAPL",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 540000000000,
+      "evToEBITDA": 14.0
+    },
+    "ratios": {
+      "symbol": "AAPL",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 9.0,
+      "debtToEquityRatio": 1.4,
+      "quickRatio": 1.1
+    }
+  },
+  "META": {
+    "profile": {
+      "symbol": "META",
+      "companyName": "Meta (demo)",
+      "price": 310,
+      "marketCap": 230000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "META",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 207000000000,
+      "evToEBITDA": 11.5
+    },
+    "ratios": {
+      "symbol": "META",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 17.0,
+      "debtToEquityRatio": 0.5,
+      "quickRatio": 1.7
+    }
+  },
+  "MSFT": {
+    "profile": {
+      "symbol": "MSFT",
+      "companyName": "Microsoft (demo)",
+      "price": 265,
+      "marketCap": 780000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "MSFT",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 702000000000,
+      "evToEBITDA": 17.5
+    },
+    "ratios": {
+      "symbol": "MSFT",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 21.0,
+      "debtToEquityRatio": 0.7,
+      "quickRatio": 1.4
+    }
+  },
+  "NVDA": {
+    "profile": {
+      "symbol": "NVDA",
+      "companyName": "NVIDIA (demo)",
+      "price": 95,
+      "marketCap": 420000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "NVDA",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 378000000000,
+      "evToEBITDA": 24.0
+    },
+    "ratios": {
+      "symbol": "NVDA",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 6.5,
+      "debtToEquityRatio": 0.3,
+      "quickRatio": 2.2
+    }
+  },
+  "GOOGL": {
+    "profile": {
+      "symbol": "GOOGL",
+      "companyName": "Alphabet (demo)",
+      "price": 110,
+      "marketCap": 530000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "GOOGL",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 477000000000,
+      "evToEBITDA": 13.0
+    },
+    "ratios": {
+      "symbol": "GOOGL",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 12.8,
+      "debtToEquityRatio": 0.2,
+      "quickRatio": 1.8
+    }
+  },
+  "CRM": {
+    "profile": {
+      "symbol": "CRM",
+      "companyName": "Salesforce (demo)",
+      "price": 130,
+      "marketCap": 140000000000,
+      "currency": "USD"
+    },
+    "key-metrics": {
+      "symbol": "CRM",
+      "date": "2020-12-31",
+      "period": "FY",
+      "marketCap": 126000000000,
+      "evToEBITDA": 16.0
+    },
+    "ratios": {
+      "symbol": "CRM",
+      "date": "2020-12-31",
+      "period": "FY",
+      "bookValuePerShare": 15.0,
+      "debtToEquityRatio": 0.9,
+      "quickRatio": 0.9
+    }
+  }
+}
