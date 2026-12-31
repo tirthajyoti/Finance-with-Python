@@ -1,0 +1,8 @@
+# Python 3.11/3.12. financeAPI is a local module, not a PyPI dependency.
+# The external financial data endpoints used by legacy code may require access,
+# credentials or migration; package installation does not guarantee API availability.
+notebook
+ipykernel
+numpy
+pandas
+matplotlib
